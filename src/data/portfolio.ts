@@ -22,7 +22,7 @@ export const profile = {
     { name: "W3Schools", url: "https://www.w3profile.com/gregory656", detail: "Web development tutorials · guided practice", icon: "w3schools" },
   ],
   availability: "Open to Software Engineering Roles",
-  resume: "/documents/stephen-gregory-otieno-cv.pdf",
+  resume: "/documents/Gregory_Stephen_Full_Stack_Software_Engineer_CV.pdf",
 } as const;
 
 export type Project = {

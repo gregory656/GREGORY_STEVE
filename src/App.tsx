@@ -31,6 +31,8 @@ const certificates = [
   { title: "SQL Basic", url: "https://www.hackerrank.com/certificates/cceabf8651a9", pdf: "/documents/sql-basic-certificate.pdf" },
   { title: "SQL Intermediate", url: "https://www.hackerrank.com/certificates/26e6e540649f", pdf: "/documents/sql-intermediate-certificate.pdf" },
   { title: "SQL Advanced", url: "https://www.hackerrank.com/certificates/9ceab2ee56f4", pdf: "/documents/sql-advanced-certificate.pdf" },
+  { title: "Software Engineer", url: "https://www.hackerrank.com/certificates/f1bbc1995bbe", pdf: "/documents/software_engineer certificate.pdf" },
+  { title: "Software Engineer Intern", url: "https://www.hackerrank.com/certificates/f0c4535a3857", pdf: "/documents/software_engineer_intern certificate.pdf" },
 ];
 
 function Arrow({ diagonal = false }: { diagonal?: boolean }) {
