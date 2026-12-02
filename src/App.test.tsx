@@ -80,7 +80,7 @@ describe("portfolio navigation and project explorer", () => {
     render(<App />);
     const downloads = screen.getAllByRole("link", { name: /Download résumé/ });
     expect(downloads[0].getAttribute("href")).toBe(
-      "/documents/stephen-gregory-otieno-cv.pdf",
+      "/documents/Gregory_Stephen_Full_Stack_Software_Engineer_CV.pdf",
     );
     expect(downloads[0].hasAttribute("download")).toBe(true);
 
